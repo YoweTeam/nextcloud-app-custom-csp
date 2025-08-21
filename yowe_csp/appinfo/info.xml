@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<info>
+	<id>yowe_csp</id>
+	<name>Yowe CSP</name>
+	<summary>Allow custom domains in CSP</summary>
+	<description>Inject CSP directives to allow loading and reporting to custom domains, blog: https://www.yow.net github: https://github.com/YoweTeam/nextcloud-app-custom-csp</description>
+	<version>1.0.0</version>
+	<licence>Apache-2.0 license</licence>
+	<author>yowe team</author>
+	<namespace>YoweCSP</namespace>
+	<category>tools</category>
+	<bootstrap>OCA\YoweCSP\AppInfo\Application</bootstrap>
+	<dependencies>
+		<nextcloud min-version="24" max-version="31"/>
+	</dependencies>
+</info>
+

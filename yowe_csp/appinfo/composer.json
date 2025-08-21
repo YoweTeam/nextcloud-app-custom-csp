@@ -1,0 +1,11 @@
+{
+  "name": "local/yowe_csp",
+  "type": "project",
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "OCA\\YoweCSP\\": "lib/"
+    }
+  }
+}
+
